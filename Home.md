@@ -24,7 +24,7 @@ Output:<br>
 ![](https://github.com/Sreevallitata/pythondeeplearning/blob/master/Document/img2.PNG)
 
 
-### **Question 3: Write a program that accepts a sentence and replace each occurrence of ‘python’ with ‘pythons’ without using regex **<br>
+### **Question 3: Write a program that accepts a sentence and replace each occurrence of ‘python’ with ‘pythons’ without using regex<br>**
 Code:<br>
 ![](https://github.com/Sreevallitata/pythondeeplearning/blob/master/Document/img3.PNG)
 
